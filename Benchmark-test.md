@@ -19,8 +19,8 @@ Implementation of java.io.Writer which ignores any input.
 * iteration 50 times
 
 ## Result:
-* `PrintWriter` XXXms
-* `DecimalWriter` XXXms
+* `PrintWriter` 4314ms
+* `DecimalWriter` 2680ms
 
 ***
 
