@@ -12,7 +12,7 @@ Implementation of java.io.Writer which ignores any input.
 
 ## Comparison:
 * `java.io.PrintWriter#print(int)`
-* `io.github.olyutorskii.jarabradix.DecimalWriter#print(int)`
+* `io.github.olyutorskii.jarabradix.DecimalWriter#print(int)` Ver. 1.101.2
 
 ## Test Size:
 * array size 1,000,000
